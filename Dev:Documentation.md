@@ -14,4 +14,4 @@ If you open the project in Godot, you'll see an empty 2D space. In the node list
 * [[Board syntax]]
 * [[Chains and game logic]]
 * [[Onscreen drawing]]
-* [[Fonts]]
+* [[Fonts|Dev:Documentation Fonts]]
